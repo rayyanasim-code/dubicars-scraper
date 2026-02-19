@@ -1,6 +1,5 @@
 # 🚗 DubiCars New Car Scraper
 
-![CI](https://github.com/rayyanasim-code/dubicars-scraper/actions/workflows/ci.yml/badge.svg)
 ![Coverage](https://codecov.io/gh/rayyanasim-code/dubicars-scraper/branch/main/graph/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Playwright](https://img.shields.io/badge/Automation-Playwright-green.svg)
@@ -106,20 +105,13 @@ Data schema:
 
 # 🖥 Console Preview
 
-    [INFO] Launching browser...
-    [INFO] Navigating to listings...
-    [INFO] Extracting vehicle data...
-    [INFO] 28 vehicles captured
-    [INFO] Writing Excel file...
-    [INFO] Completed successfully
-
 ![Console Preview](images/console_preview.png)
 
 ---
 
 # 📊 Output Preview
 
-![Excel Preview](images/excel_preview.png)
+![Excel Preview](images/excel_preview.jpg)
 
 ---
 

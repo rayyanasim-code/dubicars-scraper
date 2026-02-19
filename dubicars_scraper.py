@@ -13,7 +13,7 @@ from openpyxl import Workbook
 DEFAULT_BRAND_PATH = input("Enter brand name (Press Enter for default): ")  # path fragment used by Dubicars for the brand page
 DEFAULT_OUTFILE = "dubicars_new_cars.xlsx"
 DEFAULT_TIMEOUT = 30000  # ms
-if NOT DEFAULT_BRAND_PATH:
+if not DEFAULT_BRAND_PATH:
 	DEFAULT_BRAND_PATH = "toyota"
 
 
